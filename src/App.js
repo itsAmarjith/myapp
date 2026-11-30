@@ -1,10 +1,10 @@
 import React from 'react'
-import List2 from './Components/List2'
+import List3 from './Components/list3'
 
 function App() {
   return (
     <div>
-      <List2/>
+      <List3/>
     </div>
   )
 }
