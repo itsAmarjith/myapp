@@ -1,18 +1,16 @@
 import React from 'react'
-// import Parent1 from './Components/Parent1'
-// import Parent from './Components/Parent'
-import Event from './Components/Event'
+import List2 from './Components/List2'
 
 function App() {
   return (
     <div>
-      {/* <Parent/> */}
-      {/* <Parent1/> */}
-      <Event/>
+      <List2/>
     </div>
   )
 }
 
 export default App
+
+
 
 
