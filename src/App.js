@@ -1,15 +1,17 @@
 import React from 'react'
-import List4 from './Components/list4'
+import Count1 from './Components/Count1'
+
 
 function App() {
   return (
     <div>
-      <List4/>
+      <Count1/>
     </div>
   )
 }
 
 export default App
+
 
 
 
