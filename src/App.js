@@ -1,11 +1,11 @@
 import React from 'react'
-import Count1 from './Components/Count1'
+import Count2 from './Components/Count2'
 
 
 function App() {
   return (
     <div>
-      <Count1/>
+      <Count2/>
     </div>
   )
 }
