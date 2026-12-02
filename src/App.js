@@ -1,16 +1,15 @@
 import React from 'react'
-import Count2 from './Components/Count2'
+import Increments from './Components/Increments'
 
 
-function App() {
+export default function App() {
   return (
     <div>
-      <Count2/>
+      <Increments/>
     </div>
   )
 }
 
-export default App
 
 
 
