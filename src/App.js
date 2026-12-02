@@ -1,17 +1,17 @@
 import React from 'react'
-import Increments from './Components/Increments'
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import Home from './Components/Home'
+import Login from './Components/Login'
 
-
-export default function App() {
+function App() {
   return (
-    <div>
-      <Increments/>
-    </div>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/login" element={<Login />} />
+      </Routes>
+    </BrowserRouter>
   )
 }
 
-
-
-
-
-
+export default App
