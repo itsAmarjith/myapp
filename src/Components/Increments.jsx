@@ -17,7 +17,7 @@ function Increments() {
 
   return (
     <div>
-      <h1>Counter App</h1>
+      <h1>Counter</h1>
 
       <h2>{count}</h2>
 
